@@ -1,6 +1,6 @@
 # Ventilation mixte — Extension BankPerfect
 
-Extension [Luau](https://luau.org/) pour **BankPerfect** permettant de remplacer une opération par plusieurs opérations de **signes librement choisis** (recettes `+` et dépenses `−`), tout en conservant la convention native de ventilation de BankPerfect.
+Extension [Luau](https://luau.org/) pour **BankPerfect** permettant de remplacer une opération par plusieurs opérations de **signes différents** (recettes `+` et dépenses `−`), tout en conservant la convention native de ventilation de BankPerfect.
 
 ## Pourquoi cette extension ?
 
@@ -14,7 +14,7 @@ La ventilation classique impose généralement des parts de même signe. **Venti
 
 ## Fonctionnalités
 
-- **Signes mixtes libres** : chaque ligne peut être définie en *Recette (+)* ou *Dépense (−)*. La saisie d'un montant négatif (ex. `-450`) bascule automatiquement la ligne en *Dépense (−)*.
+- **Signes mixtes** : chaque ligne peut être définie en *Recette (+)* ou *Dépense (−)*. La saisie d'un montant négatif (ex. `-450`) bascule automatiquement la ligne en *Dépense (−)*.
 - **Suivi de l'équilibre en temps réel** : affichage des totaux (*Recettes*, *Dépenses*, *Somme nette*, *Écart*) calculés en entiers (dix-millièmes d'unité) pour éviter toute erreur d'arrondi flottant.
 - **Complétion automatique du reste** : le bouton **Mettre le reste** sur chaque ligne calcule et applique le montant (et le signe) exact nécessaire pour équilibrer la ventilation.
 - **Paramétrage complet par ligne** : sens, montant, date, détail, catégorie et mode de paiement. Tant que le mode n'est pas choisi manuellement, il s'adapte au signe (*Virement reçu* / *Prélèvement* ou mode d'origine).
