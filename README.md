@@ -1,3 +1,5 @@
+ATTENTION : L'intégration native de cette extension sera mise en place à compter du 24/12/2026 dans BankPerfect. Le dépôt est donc en archive.
+
 # Ventilation mixte — Extension BankPerfect
 
 Extension [Luau](https://luau.org/) pour **BankPerfect** permettant de remplacer une opération par plusieurs opérations de **signes différents** (recettes `+` et dépenses `−`), tout en conservant la convention native de ventilation de BankPerfect.
